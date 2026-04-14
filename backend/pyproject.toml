@@ -1,0 +1,18 @@
+[project]
+name = "agno-news-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno>=2.5.7",
+    "cognee-community-vector-adapter-redis>=0.1.1",
+    "cognee[neo4j]>=0.1.19",
+    "ddgs>=9.11.2",
+    "duckduckgo-search>=8.1.1",
+    "fastapi>=0.115.0",
+    "motor>=3.6.0",
+    "openai>=2.26.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn[standard]>=0.34.0",
+]
